@@ -115,19 +115,6 @@ npm test
 
 The tests cover every scanner rule (positive and negative cases), clean fixtures that must produce zero findings, the snapshot helpers, and the skill's structure (frontmatter, links, manifests).
 
-## فارسی
-
-**unvibe** یک اسکیل برای Claude Code، Codex و Antigravity است که رابط‌های کاربری «وایب‌کد» شده و شبیه خروجی هوش مصنوعی را به یک طراحی واقعی و حساب‌شده تبدیل می‌کند. اول نشانه‌ها را پیدا می‌کند: گرادیان بنفش و آبی، درخشش، ایموجی به جای آیکون، نشان‌های «جدید ✨»، متن‌های اغراق‌آمیز و فاصله‌گذاری نامنظم. بعد از روی خود محصول یک جهت طراحی تعیین می‌کند و صفحه را مرحله به مرحله بازسازی می‌کند. صفحه‌های راست‌به‌چپ هم پشتیبانی می‌شوند، با قواعد ویژه برای فارسی: `dir="rtl"`، فونت وزیرمتن، فاصله‌ی حروف صفر، یک سیستم ارقام، نیم‌فاصله و «ی» و «ک» فارسی.
-
-نصب در Claude Code:
-
-```bash
-claude plugin marketplace add OstvarH/unvibe
-claude plugin install unvibe@ostvarh
-```
-
-استفاده: `/unvibe این داشبورد`
-
 ## License
 
 [MIT](LICENSE) © OstvarH
