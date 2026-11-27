@@ -1,0 +1,10 @@
+{
+  "name": "unvibe",
+  "version": "1.0.0",
+  "description": "Turns vibecoded, AI-looking UI into a deliberately designed interface that belongs to its product",
+  "author": { "name": "OstvarH", "url": "https://github.com/OstvarH" },
+  "homepage": "https://github.com/OstvarH/unvibe",
+  "repository": "https://github.com/OstvarH/unvibe",
+  "license": "MIT",
+  "keywords": ["design", "ui", "skill", "redesign", "rtl", "persian"]
+}

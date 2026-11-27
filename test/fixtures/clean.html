@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ledgerly · Invoices</title>
+    <style>
+      :root {
+        --page: #131314;
+        --card: #1a1a1c;
+        --raised: #232326;
+        --text: #ececee;
+        --text-2: #a3a3a8;
+        --muted: #86868c;
+        --accent: #2f9e6a;
+        --ease: cubic-bezier(.2, .7, .2, 1);
+      }
+      body { margin: 0; background: var(--page); color: var(--text); font: 14px/1.5 "IBM Plex Sans", system-ui, sans-serif; }
+      .shell { display: grid; grid-template-columns: 256px 1fr; min-height: 100vh; }
+      .side { background: #0e0e0f; padding: 16px; border-inline-end: 1px solid rgb(236 236 238 / .08); }
+      .nav a { display: flex; gap: 8px; height: 36px; align-items: center; padding: 0 8px; border-radius: 8px; color: var(--text-2); transition: background-color 120ms var(--ease), color 120ms var(--ease); }
+      .nav a[aria-current] { background: linear-gradient(#2a2a2c, #212123); color: var(--text); }
+      .nav a:hover { background: var(--raised); }
+      .nav a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      .section-label { margin: 24px 8px 8px; font-size: 12px; color: var(--muted); letter-spacing: 0.01em; }
+      main { padding: 32px; max-width: 1440px; }
+      h1 { font-size: 48px; font-weight: 500; letter-spacing: -0.02em; margin: 0 0 8px; }
+      .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
+      .card { background: var(--card); border: 1px solid rgb(236 236 238 / .08); border-radius: 12px; padding: 20px; }
+      .figure { font-size: 28px; font-variant-numeric: tabular-nums; }
+      .delta { color: var(--accent); font-size: 13px; }
+      .btn { height: 36px; padding: 0 12px; border-radius: 8px; background: #ececee; color: #131314; border: 0; transition: transform 120ms var(--ease); }
+      .btn:active { transform: scale(.98); }
+      .popover { box-shadow: 0 12px 32px rgb(0 0 0 / .45); }
+      kbd { font: 12px "IBM Plex Mono", monospace; padding: 2px 4px; border-radius: 4px; background: var(--raised); }
+      .hide { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="side">
+        <strong>Ledgerly</strong>
+        <p class="section-label">Workspace</p>
+        <nav class="nav">
+          <a href="#" aria-current="page"><svg width="16" height="16" aria-hidden="true"></svg>Invoices</a>
+          <a href="#"><svg width="16" height="16" aria-hidden="true"></svg>Clients</a>
+          <a href="#"><svg width="16" height="16" aria-hidden="true"></svg>Reports</a>
+        </nav>
+      </aside>
+      <main>
+        <h1>November 2026</h1>
+        <p>Paid, pending and overdue invoices for Studio Halden. Press <kbd>N</kbd> for a new invoice.</p>
+        <label>Search <input type="search" placeholder="Search" /></label>
+        <div class="stats">
+          <div class="card"><p>Paid this month</p><p class="figure">$48,210</p><p class="delta">+12% vs October</p></div>
+          <div class="card"><p>Pending</p><p class="figure">$9,340</p><p class="delta">4 fewer than last week</p></div>
+          <div class="card"><p>Overdue</p><p class="figure">$1,120</p><p class="delta">2 invoices, oldest 9 days</p></div>
+        </div>
+        <button class="btn">New invoice</button>
+        <p>Questions? Write to the team at Studio Halden.</p>
+        <p>© 2026 Ledgerly. All rights reserved™</p>
+      </main>
+    </div>
+    <script>
+      const total = 48210;
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.body.dataset.motion = "ok";
+      }
+      console.log("Ledgerly loaded!");
+    </script>
+  </body>
+</html>

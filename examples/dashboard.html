@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitFlow AI ✨ Coach Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body { font-family: Inter, system-ui, sans-serif; }
+      .grad-text {
+        background: linear-gradient(90deg, #c084fc, #60a5fa);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      .neon-card {
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(192, 132, 252, 0.55);
+        box-shadow: 0 0 30px rgba(168, 85, 247, 0.35);
+        transition: all 0.3s ease;
+      }
+      .neon-card:hover { transform: translateY(-6px) scale(1.02); }
+      .label { text-transform: uppercase; letter-spacing: 0.2em; font-size: 11px; font-weight: 800; }
+      @keyframes glowPulse { 0%, 100% { opacity: .6 } 50% { opacity: 1 } }
+    </style>
+  </head>
+  <body class="min-h-screen bg-[#0b0618] text-violet-100">
+    <div class="pointer-events-none fixed -top-40 right-0 h-[520px] w-[520px] rounded-full bg-fuchsia-600/30 blur-3xl"></div>
+    <div class="flex">
+      <aside class="w-[250px] min-h-screen border-r border-violet-500 bg-gradient-to-b from-violet-950 to-indigo-950 px-[18px] py-[22px]">
+        <div class="flex items-center gap-[9px]">
+          <div class="h-9 w-9 rounded-xl bg-gradient-to-br from-fuchsia-500 to-cyan-400 shadow-[0_0_20px_rgba(217,70,239,0.7)]"></div>
+          <span class="grad-text text-[21px] font-black">FitFlow AI</span>
+        </div>
+        <input class="mt-[26px] w-full rounded-full bg-white/5 px-[15px] py-[9px] text-sm" placeholder="Search anything..." />
+        <p class="label mt-[30px] text-violet-400">MAIN MENU</p>
+        <nav class="mt-[7px] space-y-[5px]">
+          <a class="flex items-center gap-2 rounded-xl bg-gradient-to-r from-violet-600 to-blue-600 px-3 py-[11px] transition-all hover:scale-105">🏠 Dashboard</a>
+          <a class="flex items-center gap-2 rounded-xl px-3 py-[9px] transition-all hover:scale-105">🏋️ Workouts</a>
+          <a class="flex items-center gap-2 rounded-xl px-3 py-[13px] transition-all hover:scale-105">🥗 Nutrition <span class="ml-auto rounded-full bg-pink-500 px-2 text-[10px] font-extrabold">New ✨</span></a>
+          <a class="flex items-center gap-2 rounded-xl px-3 py-[9px] transition-all hover:scale-105">👥 Clients</a>
+          <a class="flex items-center gap-2 rounded-xl px-3 py-[10px] transition-all hover:scale-105">📈 Analytics <span class="ml-auto text-[10px] font-bold">PRO</span></a>
+        </nav>
+      </aside>
+
+      <main class="flex-1 px-[34px] py-[29px]">
+        <div class="flex items-center justify-between">
+          <div>
+            <h1 class="grad-text text-[38px] font-extrabold">Welcome back, Coach Alex! 👋</h1>
+            <p class="mt-[6px] text-violet-300">Your clients are absolutely crushing it today!! 🔥🔥</p>
+          </div>
+          <span class="flex items-center gap-2 text-sm"><span class="h-2 w-2 animate-ping rounded-full bg-green-400"></span> AI Coach online</span>
+        </div>
+
+        <div class="mt-[27px] grid grid-cols-4 gap-[19px]">
+          <div class="neon-card rounded-[22px] p-[21px]">
+            <p class="label text-violet-300">💪 ACTIVE CLIENTS</p>
+            <p class="grad-text mt-2 text-[34px] font-black">48</p>
+            <p class="text-xs text-green-400">+12%!!</p>
+          </div>
+          <div class="neon-card rounded-[22px] p-[23px]">
+            <p class="label text-violet-300">🔥 SESSIONS THIS WEEK</p>
+            <p class="grad-text mt-2 text-[34px] font-black">123,456</p>
+            <p class="text-xs text-green-400">Amazing growth!</p>
+          </div>
+          <div class="neon-card rounded-[22px] p-[18px]">
+            <p class="label text-violet-300">💰 REVENUE</p>
+            <p class="grad-text mt-2 text-[34px] font-black">$12,480.50</p>
+            <p class="text-xs text-pink-400">3 less!!</p>
+          </div>
+          <div class="neon-card rounded-[22px] p-[21px]">
+            <p class="label text-violet-300">⭐ AVG RATING</p>
+            <p class="grad-text mt-2 text-[34px] font-black">4.9</p>
+            <p class="text-xs italic text-violet-300">Supercharge your coaching with AI-powered insights</p>
+          </div>
+        </div>
+
+        <div class="neon-card mt-[25px] rounded-[26px] p-[27px]">
+          <p class="label text-violet-300">📊 WEEKLY ACTIVITY</p>
+          <div class="mt-6 flex h-48 items-end gap-[11px]">
+            <div class="w-10 rounded-full bg-gradient-to-t from-pink-500 to-violet-500" style="height: 40%"></div>
+            <div class="w-10 rounded-full bg-gradient-to-t from-cyan-500 to-blue-500" style="height: 70%"></div>
+            <div class="w-10 rounded-full bg-gradient-to-t from-amber-500 to-pink-500" style="height: 55%"></div>
+            <div class="w-10 rounded-full bg-gradient-to-t from-green-500 to-cyan-500" style="height: 90%"></div>
+            <div class="w-10 rounded-full bg-gradient-to-t from-violet-500 to-fuchsia-500" style="height: 65%"></div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

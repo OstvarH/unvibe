@@ -1,0 +1,12 @@
+{
+  "name": "ostvarh",
+  "owner": { "name": "OstvarH", "url": "https://github.com/OstvarH" },
+  "metadata": { "description": "Skills by OstvarH" },
+  "plugins": [
+    {
+      "name": "unvibe",
+      "source": "./",
+      "description": "Turns vibecoded, AI-looking UI into a deliberately designed interface that belongs to its product"
+    }
+  ]
+}

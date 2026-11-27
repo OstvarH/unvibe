@@ -1,0 +1,8 @@
+node_modules/
+.claude/
+.tmp-snap/
+/unvibe/
+/unvibe-runs/
+.DS_Store
+Thumbs.db
+*.log
