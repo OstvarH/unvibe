@@ -2,6 +2,12 @@
 
 **unvibe** is an agent skill for Claude Code, Codex and Google Antigravity that turns vibecoded, AI-looking UI into an interface someone clearly designed.
 
+| Before: vibecoded (198 tells found) | After: one `/unvibe` run (0 tells) |
+| --- | --- |
+| ![A vibecoded dashboard: purple glow blobs, gradient headline, emoji everywhere, rainbow glowing bar chart](assets/before.png) | ![The same dashboard after unvibe: quiet graphite surfaces, one green accent, a stacked revenue chart, line icons and real-looking data](assets/after.png) |
+
+The "after" is unedited output of the skill on the "before" screen. Same sections, same order, same features.
+
 It finds the tells first: violet-to-blue gradients, glows, gradient headlines, emoji labels, `New ✨` badges, SHOUTY tracked labels, hype copy, off-grid spacing. Then it sets a direction from your product and rebuilds the screen pass by pass, the way a designer marks up a print-out. It works with Next.js, React, Vue, Svelte, Tailwind or plain HTML/CSS, on dashboards, apps and landing pages. It also handles right-to-left screens in Persian, Arabic and Hebrew, and live sites when all you have is a URL.
 
 ## Install
