@@ -115,6 +115,10 @@ npm test
 
 The tests cover every scanner rule (positive and negative cases), clean fixtures that must produce zero findings, the snapshot helpers, and the skill's structure (frontmatter, links, manifests).
 
+## Questions and feedback
+
+Ask a question or share an idea in [Discussions](https://github.com/OstvarH/unvibe/discussions); report a bug in [Issues](https://github.com/OstvarH/unvibe/issues).
+
 ## License
 
 [MIT](LICENSE) © OstvarH
