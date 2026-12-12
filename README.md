@@ -1,5 +1,7 @@
 # unvibe
 
+[![CI](https://github.com/OstvarH/unvibe/actions/workflows/ci.yml/badge.svg)](https://github.com/OstvarH/unvibe/actions/workflows/ci.yml)
+
 **unvibe** is an agent skill for Claude Code, Codex and Google Antigravity that turns vibecoded, AI-looking UI into an interface someone clearly designed.
 
 | Before: vibecoded (198 tells found) | After: one `/unvibe` run (0 tells) |
